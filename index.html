@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuizMaster - The Ultimate Trivia Challenge</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <i class="fa-solid fa-brain"></i>
+    <h1>QUIZMASTER</h1>
+    <p>TEST YOUR KNOWLEDGE</p>
+  </header>
+
+  <main id="card" class="card">
+    <form id="quizForm">
+      <label for="playerName"><i class="fa-solid fa-user"></i> Player Name</label>
+      <input id="playerName" class="field" type="text" placeholder="Enter your name">
+
+      <label for="category"><i class="fa-solid fa-layer-group"></i> Select Arena</label>
+      <div class="select">
+        <i class="fa-solid fa-shuffle"></i>
+        <select id="category" class="field">
+          <option value="">Random Category</option>
+          <option value="9">General Knowledge</option>
+          <option value="27">Animals</option>
+          <option value="19">Mathematics</option>
+          <option value="18">Computers</option>
+          <option value="22">Geography</option>
+          <option value="21">Sports</option>
+          <option value="23">History</option>
+          <option value="17">Science &amp; Nature</option>
+          <option value="11">Film</option>
+          <option value="12">Music</option>
+          <option value="14">Television</option>
+          <option value="15">Video Games</option>
+        </select>
+      </div>
+
+      <label for="difficulty"><i class="fa-solid fa-gauge-high"></i> Difficulty Level</label>
+      <div class="select">
+        <i class="fa-solid fa-face-smile"></i>
+        <select id="difficulty" class="field">
+          <option value="easy">Easy Mode</option>
+          <option value="medium">Medium Mode</option>
+          <option value="hard">Hard Mode</option>
+        </select>
+      </div>
+
+      <label for="amount"><i class="fa-solid fa-bolt"></i> Number of Rounds</label>
+      <input id="amount" class="field" type="number" min="1" max="50" value="10">
+      <small>More rounds = More XP potential!</small>
+
+      <p id="error"></p>
+      <button class="btn" type="submit"><i class="fa-solid fa-play"></i> Start Game</button>
+    </form>
+
+    <section id="screen" class="hidden"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
